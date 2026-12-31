@@ -45,19 +45,23 @@ I provide temporary support in critical phases to assume responsibility, stabili
 ## Professional Experience {#experience}
 
 ### Healthcare IT · Healthcare Network in Stuttgart
-**Product Owner / Product Manager · 2021–2026**
+**IT Project Lead / Product Manager (Product Owner) · 2021–2026**
 
-Responsible for strategy, roadmap, backlog and continuous development of a digital communication and workflow platform for healthcare practices and patients.
+Responsible for strategy, roadmap, backlog and continuous development of a digital communication and workflow platform for healthcare practices and patients – across the entire product lifecycle.
 
-- Functional leadership of an international, interdisciplinary team of up to 10 developers and designers
+- Functional leadership of an international, interdisciplinary team of designers, software architects and developers (up to 10 people); steering and prioritisation of development tasks and regular performance reviews of team members
 - User and customer interviews, market and competitor analysis, translating insights into product decisions; facilitation of requirements workshops with physicians and practices
 - Evolution from a messenger into a platform for practice workflow management and secure patient communication
+- Quality assurance through definition of functional acceptance criteria, conducting tests and business acceptance of new features and software releases
+- Independent planning, steering and implementation of projects with internal and external partners, including schedule, resource and progress control
 - Preparation and management of rollout to **250+ healthcare practices** and **5,000+ patients**
 - Managed a development vendor transition from offshore to nearshore, including knowledge transfer and quality standards
 - Designed and technically implemented AI/LLM functionality for translation and summarisation; not rolled out to production due to data-protection considerations
 - Specification and responsibility for individual product modules, including medical letters (Arztbrief) and disease management programmes (DMP)
 - Translation of German healthcare regulatory requirements into concrete product requirements, such as deletion rules and video consultation; compliance requirements in the BSI C5 and ISO 27001 context
 - Evaluation of licensing, cost and product models
+- Support of external customers and partners, user support within the second-level support framework, and creation and maintenance of professional product, user and project documentation
+- The employer reference attests comprehensive technical knowledge, an independent and precise working style, high resilience, and consistently excellent work results to the employer's fullest satisfaction
 
 `Product Ownership` `Healthcare IT` `Matrix` `AI/LLM` `APIs` `YouTrack` `BSI C5` `ISO 27001`
 
@@ -145,8 +149,8 @@ Development of own software products and selected customer solutions since 2003.
 
 | Area | Experience / Technologies |
 |---|---|
-| **Leadership & Management** | Functional leadership, team development, international teams, deputy team leadership, stakeholder management, provider management, change & transformation |
-| **Product & Agile** | Product Ownership, Product Management, product strategy, roadmaps, backlog management, requirements engineering, epics & user stories, Scrum, Kanban, SAFe 5 (certified through 02/2022) |
+| **Leadership & Management** | Functional leadership, team development, performance reviews of team members, international teams, deputy team leadership, stakeholder management, provider management, change & transformation |
+| **Product & Agile** | Product Ownership, Product Management, product strategy, roadmaps, backlog management, requirements engineering, epics & user stories, testing & business acceptance, Scrum, Kanban, SAFe 5 (certified through 02/2022) |
 | **AI & Automation** | Generative AI, LLMs, RAG, Agentic AI, Python, n8n, AI APIs, workflow automation, AI-assisted software development & testing |
 | **Software Engineering** | PHP, Laravel, Python, JavaScript, TypeScript, Vue.js, Inertia.js, React, React Native, REST APIs, Playwright, Jest, Git/GitHub |
 | **Cloud Native & Deployment** | Docker, containerised/stateless services, CI/CD, Microsoft Azure, APIs, automated deployments |

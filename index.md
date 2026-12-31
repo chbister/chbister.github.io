@@ -44,19 +44,23 @@ Ich unterstütze Unternehmen temporär in kritischen Phasen, um Verantwortung zu
 ## Berufliche Erfahrung {#erfahrung}
 
 ### Healthcare IT · Ärzteverbund in Stuttgart
-**Product Owner / Product Manager · 2021–2026**
+**IT-Projektleiter / Produktmanager (Product Owner) · 2021–2026**
 
-Verantwortung für Strategie, Roadmap, Backlog und Weiterentwicklung einer digitalen Kommunikations- und Workflow-Plattform für Arztpraxen und Patienten.
+Verantwortung für Strategie, Roadmap, Backlog und Weiterentwicklung einer digitalen Kommunikations- und Workflow-Plattform für Arztpraxen und Patienten – über den gesamten Produktlebenszyklus.
 
-- Fachliche Führung eines internationalen, interdisziplinären Teams mit bis zu 10 Entwicklern und Designern
+- Fachliche Führung eines internationalen, interdisziplinären Teams aus Designern, Softwarearchitekten und Entwicklern (bis zu 10 Personen); Steuerung und Priorisierung von Entwicklungsaufgaben sowie regelmäßige Leistungsbeurteilungen der Teammitglieder
 - Nutzer- und Kundeninterviews, Markt- und Wettbewerbsbeobachtung sowie Übersetzung der Erkenntnisse in Produktentscheidungen; Moderation von Requirements-Workshops mit Ärzten und Praxen
 - Weiterentwicklung vom Messenger zur Plattform für Praxis-Arbeitssteuerung und sichere Patientenkommunikation
+- Qualitätssicherung durch Definition fachlicher Akzeptanzkriterien, Durchführung von Tests und fachliche Abnahme neuer Funktionen und Software-Releases
+- Eigenständige Planung, Steuerung und Umsetzung von Projekten mit internen und externen Partnern einschließlich Termin-, Ressourcen- und Fortschrittskontrolle
 - Vorbereitung und Steuerung des Rollouts für über **250 Arztpraxen** und mehr als **5.000 Patienten**
 - Steuerung eines Entwicklungsdienstleisterwechsels von Offshore zu Nearshore inklusive Wissenstransfer und Qualitätsstandards
 - Konzeption und technische Erprobung von AI-/LLM-Funktionen für Übersetzung und Zusammenfassung; aufgrund von Datenschutzabwägungen nicht produktiv ausgerollt
 - Spezifikation und Verantwortung einzelner Produktmodule, darunter Arztbrief und Disease-Management-Programme (DMP)
 - Übersetzung regulatorischer Vorgaben aus dem deutschen Gesundheitswesen in konkrete Produktanforderungen, etwa Löschregularien und Video-Sprechstunde; Compliance-Anforderungen im Umfeld von BSI C5 und ISO 27001
 - Bewertung von Lizenzierungs-, Kosten- und Produktmodellen
+- Betreuung externer Kunden und Partner, Anwenderunterstützung im Second-Level-Support sowie Erstellung und Pflege fachlicher Produkt-, Anwender- und Projektdokumentationen
+- Im Arbeitszeugnis werden umfassende Fachkenntnisse, eine selbstständige und präzise Arbeitsweise, hohe Belastbarkeit sowie jederzeit ausgezeichnete Arbeitsergebnisse zur vollsten Zufriedenheit des Arbeitgebers bescheinigt
 
 `Product Ownership` `Healthcare IT` `Matrix` `AI/LLM` `APIs` `YouTrack` `BSI C5` `ISO 27001`
 
@@ -150,8 +154,8 @@ Entwicklung eigener Softwareprodukte und ausgewählter Kundenlösungen seit 2003
 
 | Bereich | Erfahrung / Technologien |
 |---|---|
-| **Leadership & Management** | Fachliche Führung, Teamentwicklung, internationale Teams, stellvertretende Teamleitung, Stakeholder Management, Provider Management, Change & Transformation |
-| **Product & Agile** | Product Ownership, Product Management, Produktstrategie, Roadmap, Backlog Management, Requirements Engineering, Epics & User Stories, Scrum, Kanban, SAFe 5 (Zertifizierung gültig bis 02/2022) |
+| **Leadership & Management** | Fachliche Führung, Teamentwicklung, Leistungsbeurteilung von Teammitgliedern, internationale Teams, stellvertretende Teamleitung, Stakeholder Management, Provider Management, Change & Transformation |
+| **Product & Agile** | Product Ownership, Product Management, Produktstrategie, Roadmap, Backlog Management, Requirements Engineering, Epics & User Stories, Tests & fachliche Abnahme, Scrum, Kanban, SAFe 5 (Zertifizierung gültig bis 02/2022) |
 | **AI & Automation** | Generative AI, LLM, RAG, Agentic AI, Python, n8n, AI APIs, Workflow Automation, AI-gestützte Softwareentwicklung & Testing |
 | **Software Development** | PHP, Laravel, Python, JavaScript, TypeScript, Vue.js, Inertia.js, React, React Native, REST APIs, Playwright, Jest, Git/GitHub |
 | **Cloud Native & Deployment** | Docker, containerisierte/stateless Services, CI/CD, Microsoft Azure, APIs, automatisierte Deployments |
